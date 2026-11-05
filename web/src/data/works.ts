@@ -106,6 +106,22 @@ export const WORKS: Record<'zh' | 'en', WorksLang> = {
         ],
         footer: '录音转文字 · AI 总结 · 分类与状态跟踪 · 本地优先架构',
       },
+      {
+        id: 'trywear',
+        no: '03',
+        title: 'TryWear 试衣间',
+        tagline: '实体零售 · 虚拟试衣',
+        items: [
+          {
+            name: 'TryWear 试衣间',
+            meta: '实体服装店试衣大屏 MVP',
+            tags: ['零售科技', 'Web', 'AI'],
+            website: 'https://trywear.site/',
+            slug: 'trywear',
+          },
+        ],
+        footer: '手机拍照上架 · 大屏橱窗 · 扫码选衣与排队叫号 · 实时模型适配',
+      },
     ],
   },
   en: {
@@ -160,6 +176,22 @@ export const WORKS: Record<'zh' | 'en', WorksLang> = {
         ],
         footer: 'Speech-to-text · AI summaries · categories & status tracking · local-first architecture',
       },
+      {
+        id: 'trywear',
+        no: '03',
+        title: 'TryWear',
+        tagline: 'In-store retail · virtual fitting',
+        items: [
+          {
+            name: 'TryWear',
+            meta: 'Virtual fitting room MVP for clothing stores',
+            tags: ['Retail tech', 'Web', 'AI'],
+            website: 'https://trywear.site/',
+            slug: 'trywear',
+          },
+        ],
+        footer: 'Mobile product upload · in-store display · QR queue & calling · real-time model adapters',
+      },
     ],
   },
 }
@@ -169,6 +201,7 @@ export const WORKS: Record<'zh' | 'en', WorksLang> = {
 export const SECTION_COVERS: Record<string, string> = {
   easyai: `${import.meta.env.BASE_URL}works/covers/easyai.png`,
   starift: `${import.meta.env.BASE_URL}works/covers/starift.png`,
+  trywear: `${import.meta.env.BASE_URL}works/covers/trywear.jpg`,
 }
 
 // 统计一个板块的作品数（items 或 groups 求和），用于索引行 hover 显示
