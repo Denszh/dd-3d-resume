@@ -114,7 +114,7 @@ export const WORKS: Record<'zh' | 'en', WorksLang> = {
         items: [
           {
             name: 'TryWear 试衣间',
-            meta: '实体服装店试衣大屏 MVP',
+            meta: '实体服装店试衣大屏',
             tags: ['零售科技', 'Web', 'AI'],
             website: 'https://trywear.site/',
             slug: 'trywear',
@@ -184,7 +184,7 @@ export const WORKS: Record<'zh' | 'en', WorksLang> = {
         items: [
           {
             name: 'TryWear',
-            meta: 'Virtual fitting room MVP for clothing stores',
+            meta: 'Virtual fitting room for clothing stores',
             tags: ['Retail tech', 'Web', 'AI'],
             website: 'https://trywear.site/',
             slug: 'trywear',

@@ -83,7 +83,7 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
           },
           {
             heading: 'TryWear',
-            sub: 'In-store virtual fitting room MVP · product, design & full-stack development',
+            sub: 'In-store virtual fitting room · product design & full-stack development',
             link: 'https://trywear.site/',
           },
           {
@@ -159,7 +159,7 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
           },
           {
             heading: 'TryWear 试衣间',
-            sub: '面向实体服装店的试衣大屏 MVP · 产品设计与全栈开发',
+            sub: '面向实体服装店的试衣大屏 · 产品设计与全栈开发',
             link: 'https://trywear.site/',
           },
           {
