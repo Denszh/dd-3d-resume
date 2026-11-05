@@ -82,6 +82,11 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
             link: 'https://apps.apple.com/us/app/%E6%98%9F%E6%8B%BE/id6812587855',
           },
           {
+            heading: 'TryWear',
+            sub: 'In-store virtual fitting room MVP · product, design & full-stack development',
+            link: 'https://trywear.site/',
+          },
+          {
             heading: 'Solo = a whole team',
             sub: 'market · design · code · launch · pricing · growth',
           },
@@ -151,6 +156,11 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
             sub: '语音优先的个人灵感捕捉 App · 已上架 App Store',
             logoImg: `${import.meta.env.BASE_URL}images/starift-logo.png`,
             link: 'https://apps.apple.com/us/app/%E6%98%9F%E6%8B%BE/id6812587855',
+          },
+          {
+            heading: 'TryWear 试衣间',
+            sub: '面向实体服装店的试衣大屏 MVP · 产品设计与全栈开发',
+            link: 'https://trywear.site/',
           },
           {
             heading: '一个人 = 一支团队',
