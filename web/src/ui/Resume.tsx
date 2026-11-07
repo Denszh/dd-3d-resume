@@ -87,6 +87,11 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
             link: 'https://trywear.site/',
           },
           {
+            heading: 'Water Lu',
+            sub: 'Pixel-art water tracker for iPhone & Apple Watch',
+            link: 'https://dengzh.site/waterlu/app',
+          },
+          {
             heading: 'Solo = a whole team',
             sub: 'market · design · code · launch · pricing · growth',
           },
@@ -161,6 +166,12 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
             heading: 'TryWear 试衣间',
             sub: '面向实体服装店的试衣大屏 · 产品设计与全栈开发',
             link: 'https://trywear.site/',
+          },
+          {
+            heading: 'Water Lu',
+            sub: '像素风喝水记录 App · iPhone 与 Apple Watch',
+            logoImg: `${import.meta.env.BASE_URL}waterlu/icon-256.png`,
+            link: 'https://dengzh.site/waterlu/app',
           },
           {
             heading: '一个人 = 一支团队',

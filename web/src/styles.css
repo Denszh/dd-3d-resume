@@ -1381,6 +1381,12 @@ canvas {
   object-fit: cover;
   display: block;
 }
+.wk-card-cover.is-waterlu {
+  background: #83dec9;
+}
+.wk-card-cover.is-waterlu img {
+  object-fit: contain;
+}
 .wk-card-cover-ph {
   position: absolute;
   inset: 0;
