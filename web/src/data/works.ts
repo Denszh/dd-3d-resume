@@ -122,6 +122,22 @@ export const WORKS: Record<'zh' | 'en', WorksLang> = {
         ],
         footer: '手机拍照上架 · 大屏橱窗 · 扫码选衣与排队叫号 · 实时模型适配',
       },
+      {
+        id: 'waterlu',
+        no: '04',
+        title: 'Water Lu',
+        tagline: '像素养成 · 饮水习惯',
+        items: [
+          {
+            name: 'Water Lu',
+            meta: '像素风喝水记录 App · iPhone 与 Apple Watch',
+            tags: ['iOS', 'Apple Watch', '像素艺术'],
+            website: 'https://dengzh.site/waterlu/app',
+            slug: 'waterlu',
+          },
+        ],
+        footer: '便捷饮水记录 · 漂流瓶与像素收藏 · 露露成长 · iCloud 同步',
+      },
     ],
   },
   en: {
@@ -192,6 +208,22 @@ export const WORKS: Record<'zh' | 'en', WorksLang> = {
         ],
         footer: 'Mobile product upload · in-store display · QR queue & calling · real-time model adapters',
       },
+      {
+        id: 'waterlu',
+        no: '04',
+        title: 'Water Lu',
+        tagline: 'Pixel art · healthy habits',
+        items: [
+          {
+            name: 'Water Lu',
+            meta: 'Pixel-art water tracker for iPhone & Apple Watch',
+            tags: ['iOS', 'Apple Watch', 'Pixel art'],
+            website: 'https://dengzh.site/waterlu/app',
+            slug: 'waterlu',
+          },
+        ],
+        footer: 'Quick water logging · drift bottles & collectibles · Lulu growth · iCloud sync',
+      },
     ],
   },
 }
@@ -202,6 +234,7 @@ export const SECTION_COVERS: Record<string, string> = {
   easyai: `${import.meta.env.BASE_URL}works/covers/easyai.png`,
   starift: `${import.meta.env.BASE_URL}works/covers/starift.png`,
   trywear: `${import.meta.env.BASE_URL}works/covers/trywear.jpg`,
+  waterlu: `${import.meta.env.BASE_URL}waterlu/icon-256.png`,
 }
 
 // 统计一个板块的作品数（items 或 groups 求和），用于索引行 hover 显示

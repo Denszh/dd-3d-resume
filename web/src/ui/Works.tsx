@@ -50,7 +50,7 @@ function SectionCard({
         <h3 className="wk-card-title">{section.title}</h3>
         <span className="wk-card-tagline">{section.tagline}</span>
       </div>
-      <div className="wk-card-cover">
+      <div className={`wk-card-cover${section.id === 'waterlu' ? ' is-waterlu' : ''}`}>
         {cover && !coverError ? (
           <img src={cover} alt="" onError={() => setCoverError(true)} />
         ) : (
