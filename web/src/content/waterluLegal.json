@@ -1,0 +1,281 @@
+{
+ "updated": "2026-11-07",
+ "effective": "2026-11-07",
+ "contact": "support-waterlu@dengzh.site",
+ "privacy": {
+  "zh": [
+   {
+    "t": "引言",
+    "b": "本隐私政策适用于 Water Lu 应用程序（包括 iPhone 应用、Apple Watch 应用、小组件及相关扩展，以下统称\"本应用\"）。本应用由 Water Lu 开发者（以下简称\"我们\"）提供。我们重视您的个人信息与隐私保护，并依据适用的个人信息保护法律法规处理您的个人信息。请您在使用本应用前仔细阅读并充分理解本政策；您开始使用本应用即表示您已阅读并同意本政策。如您不同意本政策的任何内容，请停止使用本应用。"
+   },
+   {
+    "t": "一、我们处理的信息",
+    "b": "1. 本应用为本地优先设计。我们不要求您注册账号，不收集您的姓名、手机号码、电子邮箱、精确位置、通讯录、设备标识符或广告标识符，亦不在我们控制的服务器上存储您的任何数据。\n2. 为实现本应用的核心功能，以下信息由您主动产生并保存在您的设备上：\n（1）饮水记录：饮水量、记录时间及时区、饮品类型与糖度、记录来源（iPhone、Apple Watch、小组件、通知等）；\n（2）偏好设置：每日饮水目标、起床与睡觉时间、提醒间隔与提醒方式、显示与外观设置；\n（3）应用内进度数据：成长等级、收藏品、漂流瓶记录、日记、用于生成随机结果的本地随机种子。\n3. 上述信息可能间接反映您的健康习惯。我们仅在您的设备及您本人的 iCloud 账户中处理该等信息，我们无法访问。"
+   },
+   {
+    "t": "二、信息的使用目的",
+    "b": "上述信息仅用于以下目的：记录与统计您的饮水情况；在您设定的时间范围内发送饮水提醒；计算成长进度并展示收藏内容；在您的设备之间同步数据。我们不会将您的信息用于广告、用户画像、自动化决策或任何与上述目的无关的用途。"
+   },
+   {
+    "t": "三、iCloud 同步",
+    "b": "1. 本应用默认使用 Apple 提供的 iCloud（CloudKit 私有数据库）在您登录同一 Apple 账户的设备之间同步数据。该等数据存储于您本人的 iCloud 账户，由 Apple 依据其隐私政策提供存储与安全保护，我们无法访问。\n2. 您可以随时在本应用\"设置 → 设备与数据 → iCloud 同步\"中关闭该功能。关闭后，数据仅保存在当前设备。"
+   },
+   {
+    "t": "四、Apple 健康",
+    "b": "仅当您在本应用中主动开启\"写入 Apple 健康\"并在系统中授权后，本应用才会将饮水量写入\"健康\"App 的\"饮水\"项目。本应用不读取\"健康\"中的任何数据。您可以随时在系统\"设置 → 健康 → 数据访问与设备\"中撤回授权。通过 HealthKit 获得的数据不会被用于广告或向任何第三方披露。"
+   },
+   {
+    "t": "五、Apple Watch",
+    "b": "iPhone 与 Apple Watch 之间通过 Apple 的 WatchConnectivity 框架在您的设备之间直接传输饮水记录与设置，不经过我们的服务器。"
+   },
+   {
+    "t": "六、通知",
+    "b": "饮水提醒为在您的设备本地安排的本地通知，不经过网络传输。您可以在本应用设置或系统设置中关闭通知。"
+   },
+   {
+    "t": "七、网络连接",
+    "b": "本应用仅在以下情形下连接网络：\n（1）iCloud 同步（如已开启），由 Apple 提供；\n（2）您主动点击\"检查更新\"时，本应用向 Apple 的 App Store 查询本应用的最新版本号。该请求仅包含本应用的标识信息，不包含您的个人信息；Apple 可能依据其隐私政策获取网络请求中的技术信息（如 IP 地址）。"
+   },
+   {
+    "t": "八、联系与反馈",
+    "b": "当您通过\"功能建议\"或\"联系作者\"向我们发送电子邮件时，我们将收到您的电子邮箱地址、邮件内容以及邮件中自动附带的应用版本、设备型号和系统版本信息（您可在发送前删除）。我们仅将该等信息用于回复和处理您的反馈，在完成处理所需的期间内保留，并在不再需要时予以删除。"
+   },
+   {
+    "t": "九、数据导出与备份文件",
+    "b": "您可以在本应用中导出备份文件。备份文件由您自行保存和管理，包含防篡改签名，签名密钥保存在您的 iCloud 钥匙串中。我们不会获取您的备份文件。"
+   },
+   {
+    "t": "十、第三方服务与 SDK",
+    "b": "本应用未集成任何第三方广告、统计分析、崩溃收集或推送 SDK，不进行跨应用跟踪。本应用使用的 Apple 系统服务（iCloud、HealthKit、WatchConnectivity、App Store）受 Apple 隐私政策约束。"
+   },
+   {
+    "t": "十一、信息的存储与安全",
+    "b": "1. 您的信息存储于您的设备以及（如已开启同步）您本人的 iCloud 账户中。iCloud 数据的存储地点由 Apple 根据其服务安排确定，可能位于您所在国家或地区之外。\n2. 本地数据受 iOS 系统的数据保护机制保护。请您妥善保管设备及 Apple 账户，避免信息泄露。"
+   },
+   {
+    "t": "十二、信息的共享、转让与公开披露",
+    "b": "我们不会向任何第三方出售、出租、共享、转让或公开披露您的个人信息。因我们无法访问您存储在设备及 iCloud 中的数据，我们亦无法应第三方要求提供该等数据。"
+   },
+   {
+    "t": "十三、您的权利",
+    "b": "1. 查阅与复制：您可以在本应用中随时查看全部记录，并通过\"导出备份\"获取数据副本。\n2. 更正与删除：您可以在本应用中修改或删除饮水记录；删除本应用即删除当前设备上的全部本地数据；iCloud 中的数据可在\"设置 → [您的姓名] → iCloud → 管理储存空间\"中删除。\n3. 撤回同意：您可以随时关闭 iCloud 同步、Apple 健康写入及通知权限。撤回同意不影响撤回前基于同意已进行的处理。\n4. 如您对个人信息处理有任何疑问或请求，可通过本政策所列方式联系我们。您也有权向您所在地的个人信息保护监管机构投诉。"
+   },
+   {
+    "t": "十四、未成年人保护",
+    "b": "本应用面向一般公众，不以未成年人为特定对象。若您未满 14 周岁（或您所在国家或地区法律规定的更高年龄），请在监护人的陪同和同意下阅读本政策并使用本应用。我们不会主动收集未成年人的个人信息。"
+   },
+   {
+    "t": "十五、本政策的更新",
+    "b": "我们可能根据法律法规变化或功能调整适时更新本政策。更新后的政策将在本应用及官方网站发布，并更新\"最后更新\"日期。如更新涉及您权利的重大变化，我们将以显著方式提示您。"
+   },
+   {
+    "t": "十六、联系我们",
+    "b": "如您对本政策或个人信息处理有任何疑问、意见或请求，请发送电子邮件至 support-waterlu@dengzh.site。我们将在收到请求后 15 个工作日内答复。"
+   }
+  ],
+  "en": [
+   {
+    "t": "Introduction",
+    "b": "This Privacy Policy applies to the Water Lu application, including the iPhone app, the Apple Watch app, widgets and related extensions (collectively, the \"App\"). The App is provided by the Water Lu developer (\"we\", \"us\" or \"our\"). We process personal information in accordance with applicable data protection laws. Please read this Policy carefully before using the App. By using the App, you acknowledge that you have read and agree to this Policy. If you do not agree, please stop using the App."
+   },
+   {
+    "t": "1. Information We Process",
+    "b": "1. The App is designed to work locally. We do not require an account, and we do not collect your name, phone number, email address, precise location, contacts, device identifiers or advertising identifiers. We do not store any of your data on servers we control.\n2. To provide the App's core features, the following information is created by you and stored on your device:\n(a) Intake records: amount, time and time zone, drink type and sweetness, and record source (iPhone, Apple Watch, widget, notification, etc.);\n(b) Preferences: daily goal, wake-up and bedtime, reminder interval and style, display and appearance settings;\n(c) In-app progress: growth level, collectibles, drift bottle records, diary entries and a local random seed used to generate in-app results.\n3. This information may indirectly reflect your health habits. It is processed only on your devices and in your own iCloud account, and we cannot access it."
+   },
+   {
+    "t": "2. How We Use Information",
+    "b": "The information above is used only to record and summarize your water intake, send reminders within the hours you set, calculate progress and display collectibles, and sync data between your devices. We do not use your information for advertising, profiling, automated decision-making or any purpose unrelated to these functions."
+   },
+   {
+    "t": "3. iCloud Sync",
+    "b": "1. By default, the App uses Apple iCloud (CloudKit private database) to sync data between devices signed in to the same Apple Account. This data is stored in your own iCloud account and protected by Apple under Apple's Privacy Policy. We cannot access it.\n2. You can turn this off at any time in Settings > Devices and Data > iCloud sync. When it is off, data is kept only on the current device."
+   },
+   {
+    "t": "4. Apple Health",
+    "b": "Only if you turn on \"Write to Apple Health\" in the App and grant permission in iOS will the App write water intake to the Water category of the Health app. The App does not read any data from Health. You can revoke this permission at any time in iOS Settings > Health > Data Access & Devices. Data obtained through HealthKit is never used for advertising or disclosed to any third party."
+   },
+   {
+    "t": "5. Apple Watch",
+    "b": "Intake records and settings are transferred directly between your iPhone and Apple Watch using Apple's WatchConnectivity framework, without passing through our servers."
+   },
+   {
+    "t": "6. Notifications",
+    "b": "Reminders are local notifications scheduled on your device and are not transmitted over the network. You can turn them off in the App or in iOS Settings."
+   },
+   {
+    "t": "7. Network Connections",
+    "b": "The App connects to the network only:\n(a) for iCloud sync, if enabled, which is provided by Apple; and\n(b) when you tap \"Check for updates\", to request the App's latest version number from Apple's App Store. This request contains only the App's identifier and no personal information. Apple may receive technical information such as your IP address under its own privacy policy."
+   },
+   {
+    "t": "8. Contact and Feedback",
+    "b": "When you email us through \"Suggest a feature\" or \"Contact the developer\", we receive your email address, the content of your message and the app version, device model and system version included in the email (which you may delete before sending). We use this information only to respond to and handle your feedback, keep it only as long as needed for that purpose and delete it when no longer needed."
+   },
+   {
+    "t": "9. Data Export and Backup Files",
+    "b": "You can export a backup file in the App. Backup files are stored and managed by you and contain a tamper-proof signature whose key is stored in your iCloud Keychain. We do not obtain your backup files."
+   },
+   {
+    "t": "10. Third-Party Services and SDKs",
+    "b": "The App does not include any third-party advertising, analytics, crash reporting or push notification SDKs, and does not track you across apps or websites. Apple services used by the App (iCloud, HealthKit, WatchConnectivity and the App Store) are governed by Apple's Privacy Policy."
+   },
+   {
+    "t": "11. Storage and Security",
+    "b": "1. Your information is stored on your devices and, if sync is enabled, in your own iCloud account. Apple determines where iCloud data is stored, which may be outside your country or region.\n2. Local data is protected by iOS data protection. Please keep your devices and Apple Account secure."
+   },
+   {
+    "t": "12. Sharing, Transfer and Disclosure",
+    "b": "We do not sell, rent, share, transfer or publicly disclose your personal information to any third party. Because we cannot access data stored on your devices or in your iCloud account, we are also unable to provide such data at the request of any third party."
+   },
+   {
+    "t": "13. Your Rights",
+    "b": "1. Access and copy: You can view all your records in the App at any time and obtain a copy with \"Export Backup\".\n2. Correction and deletion: You can edit or delete records in the App. Deleting the App deletes all local data on that device. Data in iCloud can be deleted in iOS Settings > [your name] > iCloud > Manage Storage.\n3. Withdrawal of consent: You can turn off iCloud sync, Apple Health writing and notifications at any time. Withdrawal does not affect processing carried out before withdrawal.\n4. If you have questions or requests about the processing of your personal information, contact us using the details below. You also have the right to lodge a complaint with the data protection authority in your place of residence."
+   },
+   {
+    "t": "14. Children",
+    "b": "The App is intended for a general audience and is not directed at children. If you are under 14 (or a higher age required by the laws of your country or region), please read this Policy and use the App with the guidance and consent of a parent or guardian. We do not knowingly collect personal information from children."
+   },
+   {
+    "t": "15. Changes to This Policy",
+    "b": "We may update this Policy from time to time to reflect changes in law or in the App. Updated versions will be published in the App and on our website with a new \"Last updated\" date. If a change materially affects your rights, we will notify you prominently."
+   },
+   {
+    "t": "16. Contact Us",
+    "b": "If you have any questions, comments or requests regarding this Policy or our handling of personal information, please email support-waterlu@dengzh.site. We will respond within 15 business days of receiving your request."
+   }
+  ]
+ },
+ "terms": {
+  "zh": [
+   {
+    "t": "引言",
+    "b": "欢迎使用 Water Lu。本使用条款（以下简称\"本条款\"）是您与 Water Lu 开发者（以下简称\"我们\"）之间就您下载、安装和使用 Water Lu 应用程序（包括 iPhone 应用、Apple Watch 应用、小组件及相关扩展，以下统称\"本应用\"）所订立的协议。请您在使用本应用前仔细阅读本条款。您下载、安装或使用本应用，即表示您已阅读、理解并同意受本条款约束。"
+   },
+   {
+    "t": "一、与 Apple 许可协议的关系",
+    "b": "本应用通过 Apple App Store 分发。您对本应用的使用同时受 Apple《标准许可协议》（Licensed Application End User License Agreement）及 Apple 媒体服务条款约束。本条款是对前述协议的补充；如二者就本应用的许可、维护支持、产品保证或第三方受益人等事项存在冲突，以 Apple《标准许可协议》为准。Apple 不是本条款的当事方，对本应用及其内容不承担责任。"
+   },
+   {
+    "t": "二、许可",
+    "b": "在您遵守本条款的前提下，我们授予您一项有限的、非排他的、不可转让的、不可再许可的、可撤销的许可，允许您在您拥有或控制的 Apple 设备上，依据 App Store 使用规则为个人非商业目的使用本应用。"
+   },
+   {
+    "t": "三、使用限制",
+    "b": "您不得：\n（1）复制、修改、改编、翻译本应用或制作其衍生作品；\n（2）对本应用进行反向工程、反编译或反汇编，但适用法律明确允许的除外；\n（3）篡改、伪造或以非正常方式修改应用数据、备份文件或记录，或规避本应用的任何技术保护措施；\n（4）出租、出借、出售、转许可或以其他方式将本应用提供给第三方；\n（5）以任何违反适用法律法规的方式使用本应用。"
+   },
+   {
+    "t": "四、健康声明",
+    "b": "本应用仅用于帮助您记录饮水情况和培养饮水习惯，不属于医疗器械，不提供医疗诊断、治疗或专业建议。应用内的目标、提醒、提示和统计结果仅供参考，不能替代专业医疗意见。如您患有肾脏、心脏或其他疾病，处于妊娠或哺乳期，或医生对您的饮水量有特别要求，请遵从专业医疗人员的意见。您应根据自身情况合理设定饮水目标，避免短时间内过量饮水。"
+   },
+   {
+    "t": "五、虚拟收藏品与随机机制",
+    "b": "1. 本应用中的成长等级、收藏品、配色、印章及其他虚拟内容（以下统称\"虚拟内容\"）仅用于在本应用内展示和娱乐，不具有任何货币价值，不能兑换现金或其他财物，不能出售、交易或转让。\n2. 漂流瓶等随机结果由本地随机种子及日期确定，相关概率在本应用内公开。虚拟内容不能通过付费获得。\n3. 我们有权为维护公平而对通过篡改数据等不正当方式获得的虚拟内容不予承认，包括拒绝导入被修改的备份文件。"
+   },
+   {
+    "t": "六、购买",
+    "b": "本应用的获取与付款通过 App Store 完成，相关价格、付款、退款及家人共享事宜适用 Apple 的相关条款与政策。"
+   },
+   {
+    "t": "七、知识产权",
+    "b": "本应用及其全部内容，包括但不限于软件代码、像素图像、角色形象\"露露\"、界面设计、文字、音效及商标，其知识产权归我们或相关权利人所有，受适用知识产权法律保护。除本条款明确授予的许可外，我们未授予您任何其他权利。您可以为个人非商业目的分享本应用生成的截图和分享卡片。"
+   },
+   {
+    "t": "八、用户数据",
+    "b": "本应用产生的数据存储于您的设备及（如已开启）您本人的 iCloud 账户中，其处理方式见《隐私政策》。您应自行负责数据的备份与保管。对于因设备故障、系统升级、iCloud 服务异常、删除本应用或其他非因我们故意或重大过失所致的数据丢失，我们在适用法律允许的范围内不承担责任。"
+   },
+   {
+    "t": "九、第三方服务",
+    "b": "本应用的部分功能依赖 Apple 提供的服务，包括 iCloud、HealthKit、通知、Apple Watch 和 App Store。该等服务由 Apple 提供并受其条款约束，其可用性不受我们控制。"
+   },
+   {
+    "t": "十、免责声明",
+    "b": "在适用法律允许的最大范围内，本应用按\"现状\"和\"现有\"基础提供。我们不对本应用的适用性、准确性、可靠性、不间断或无错误作出任何明示或默示的保证。"
+   },
+   {
+    "t": "十一、责任限制",
+    "b": "在适用法律允许的最大范围内，对于因使用或无法使用本应用而引起的任何间接、附带、特殊或后果性损失，我们不承担责任。如适用法律不允许排除或限制某些责任，则上述排除或限制在法律允许的范围内适用。本条款不排除或限制依法不得排除或限制的责任。"
+   },
+   {
+    "t": "十二、终止",
+    "b": "如您违反本条款，您依据本条款获得的许可将自动终止。您可以随时通过删除本应用终止本条款。许可终止后，您应停止使用并删除本应用。第七条、第十条、第十一条、第十四条在本条款终止后继续有效。"
+   },
+   {
+    "t": "十三、条款的变更",
+    "b": "我们可能根据法律法规变化或功能调整适时修订本条款。修订后的条款将在本应用及官方网站发布，并更新\"最后更新\"日期。如您在条款修订后继续使用本应用，即视为您接受修订后的条款；如您不同意，请停止使用本应用。"
+   },
+   {
+    "t": "十四、适用法律与其他",
+    "b": "1. 本条款的适用法律与争议解决，依照 Apple《标准许可协议》的相关约定执行。本条款不影响您依据您惯常居住地强制性法律所享有的消费者权利。\n2. 本条款任何条款被认定为无效或不可执行的，不影响其余条款的效力。\n3. 本条款与《隐私政策》共同构成您与我们之间关于本应用的完整协议。"
+   },
+   {
+    "t": "十五、联系我们",
+    "b": "如您对本条款有任何疑问，请发送电子邮件至 support-waterlu@dengzh.site。"
+   }
+  ],
+  "en": [
+   {
+    "t": "Introduction",
+    "b": "Welcome to Water Lu. These Terms of Use (the \"Terms\") form an agreement between you and the Water Lu developer (\"we\", \"us\" or \"our\") governing your download, installation and use of the Water Lu application, including the iPhone app, the Apple Watch app, widgets and related extensions (collectively, the \"App\"). Please read these Terms carefully. By downloading, installing or using the App, you confirm that you have read, understood and agree to be bound by these Terms."
+   },
+   {
+    "t": "1. Relationship with Apple's License Agreement",
+    "b": "The App is distributed through the Apple App Store. Your use of the App is also governed by Apple's Licensed Application End User License Agreement (the \"Standard EULA\") and the Apple Media Services Terms and Conditions. These Terms supplement those agreements. If these Terms conflict with the Standard EULA regarding the license, maintenance and support, product warranty or third-party beneficiary rights, the Standard EULA prevails. Apple is not a party to these Terms and is not responsible for the App or its content."
+   },
+   {
+    "t": "2. License",
+    "b": "Subject to your compliance with these Terms, we grant you a limited, non-exclusive, non-transferable, non-sublicensable and revocable license to use the App for personal, non-commercial purposes on Apple devices that you own or control, as permitted by the App Store Usage Rules."
+   },
+   {
+    "t": "3. Restrictions",
+    "b": "You must not:\n(a) copy, modify, adapt or translate the App, or create derivative works of it;\n(b) reverse engineer, decompile or disassemble the App, except to the extent expressly permitted by applicable law;\n(c) tamper with, falsify or improperly modify app data, backup files or records, or circumvent any technical protection measures of the App;\n(d) rent, lend, sell, sublicense or otherwise make the App available to any third party; or\n(e) use the App in any manner that violates applicable laws or regulations."
+   },
+   {
+    "t": "4. Health Disclaimer",
+    "b": "The App is intended only to help you track your water intake and build a drinking habit. It is not a medical device and does not provide medical diagnosis, treatment or professional advice. Goals, reminders, tips and statistics in the App are for reference only and are not a substitute for professional medical advice. If you have a kidney, heart or other medical condition, are pregnant or breastfeeding, or have been given specific fluid instructions by a doctor, follow the advice of a qualified healthcare professional. You should set a goal appropriate to your circumstances and avoid drinking excessive amounts in a short period."
+   },
+   {
+    "t": "5. Virtual Collectibles and Random Results",
+    "b": "1. Growth levels, collectibles, colors, stamps and other virtual content in the App (\"Virtual Content\") are for in-app display and entertainment only. They have no monetary value and cannot be redeemed for cash or other property, sold, traded or transferred.\n2. Random results, such as drift bottles, are determined by a local random seed and the date, and the related odds are disclosed in the App. Virtual Content cannot be purchased.\n3. To maintain fairness, we may refuse to recognize Virtual Content obtained through improper means such as data tampering, including by rejecting modified backup files."
+   },
+   {
+    "t": "6. Purchases",
+    "b": "The App is obtained and paid for through the App Store. Pricing, payment, refunds and Family Sharing are governed by Apple's applicable terms and policies."
+   },
+   {
+    "t": "7. Intellectual Property",
+    "b": "The App and all of its content, including software code, pixel art, the character \"Lulu\", interface design, text, sounds and trademarks, are owned by us or the relevant rights holders and are protected by applicable intellectual property laws. Except for the license expressly granted in these Terms, no rights are granted to you. You may share screenshots and share cards generated by the App for personal, non-commercial purposes."
+   },
+   {
+    "t": "8. Your Data",
+    "b": "Data created in the App is stored on your devices and, if enabled, in your own iCloud account, as described in our Privacy Policy. You are responsible for backing up and safeguarding your data. To the extent permitted by applicable law, we are not liable for data loss caused by device failure, system updates, iCloud service issues, deletion of the App or any other cause not attributable to our intentional misconduct or gross negligence."
+   },
+   {
+    "t": "9. Third-Party Services",
+    "b": "Some features of the App rely on services provided by Apple, including iCloud, HealthKit, notifications, Apple Watch and the App Store. These services are provided by Apple, are subject to Apple's terms and are outside our control."
+   },
+   {
+    "t": "10. Disclaimer of Warranties",
+    "b": "To the maximum extent permitted by applicable law, the App is provided \"as is\" and \"as available\", without warranties of any kind, express or implied, including any warranty of fitness for a particular purpose, accuracy, reliability, or uninterrupted or error-free operation."
+   },
+   {
+    "t": "11. Limitation of Liability",
+    "b": "To the maximum extent permitted by applicable law, we are not liable for any indirect, incidental, special or consequential damages arising from your use of, or inability to use, the App. Where applicable law does not allow the exclusion or limitation of certain liabilities, the above exclusions and limitations apply to the extent permitted by law. Nothing in these Terms excludes or limits liability that cannot be excluded or limited by law."
+   },
+   {
+    "t": "12. Termination",
+    "b": "Your license under these Terms terminates automatically if you breach these Terms. You may terminate these Terms at any time by deleting the App. Upon termination, you must stop using and delete the App. Sections 7, 10, 11 and 14 survive termination."
+   },
+   {
+    "t": "13. Changes to These Terms",
+    "b": "We may revise these Terms from time to time to reflect changes in law or in the App. Revised Terms will be published in the App and on our website with a new \"Last updated\" date. By continuing to use the App after the revised Terms take effect, you accept them. If you do not agree, please stop using the App."
+   },
+   {
+    "t": "14. Governing Law and General Provisions",
+    "b": "1. The governing law and dispute resolution for these Terms follow the applicable provisions of the Standard EULA. These Terms do not affect any consumer rights you have under the mandatory laws of your country of habitual residence.\n2. If any provision of these Terms is held invalid or unenforceable, the remaining provisions remain in full force and effect.\n3. These Terms, together with the Privacy Policy, constitute the entire agreement between you and us regarding the App."
+   },
+   {
+    "t": "15. Contact Us",
+    "b": "If you have any questions about these Terms, please email support-waterlu@dengzh.site."
+   }
+  ]
+ }
+}
