@@ -93,7 +93,7 @@
 
 /* 194 收藏 */
 .wl-collection { display: flex; gap: 40px; align-items: center; background: var(--ink); color: #fff; border: 3px solid var(--ink); box-shadow: 8px 8px 0 var(--blue); padding: 40px; }
-.wl-collection-text { flex: 1; }
+.wl-collection-text { flex: 1; min-width: 0; }
 .wl-collection-kicker { display: block; color: var(--gold); font-size: 14px; margin-bottom: 14px; }
 .wl-collection h2 { margin-bottom: 14px; color: #fff; }
 .wl-collection p { font-size: 15px; line-height: 1.75; opacity: .82; }
@@ -192,21 +192,28 @@
   .wl-links.is-open { display: flex; }
   .wl-links a { padding: 14px 18px; border-top: 2px solid #E3EAF2; box-shadow: none !important; }
   .wl-lang { margin-left: auto; }
-  .wl-hero { grid-template-columns: 1fr; min-height: 0; gap: 20px; padding-top: 30px; }
-  .wl-hero-art { height: 520px; }
-  .wl-phone { width: 240px; border-width: 10px; border-radius: 38px; }
-  .wl-legend-card { left: 0; bottom: 30px; }
+  .wl-hero { grid-template-columns: 1fr; min-height: 0; gap: 20px; padding-top: 30px; padding-bottom: 60px; }
+  .wl-hero-art { height: auto; flex-direction: column; gap: 20px; padding-top: 24px; }
+  .wl-phone { width: min(240px, 100%); flex: none; border-width: 10px; border-radius: 38px; }
+  .wl-legend-card { position: relative; left: auto; bottom: auto; align-self: center; }
   .wl-orbit { width: 56px; height: 56px; }
   .wl-features, .wl-promises { grid-template-columns: 1fr; }
   .wl-steps { grid-template-columns: 1fr 1fr; }
   .wl-steps-track { display: none; }
   .wl-collection { flex-direction: column; padding: 26px; }
-  .wl-collection-grid { grid-template-columns: repeat(4, 1fr); width: 100%; }
-  .wl-collection-tile { width: auto; aspect-ratio: 1; }
+  .wl-collection-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); width: 100%; }
+  .wl-collection-tile { width: 100%; height: auto; min-width: 0; aspect-ratio: 1; }
+  .wl-collection-tile img { width: min(60px, 100%); height: auto; }
   .wl-section { padding-top: 80px; }
   .wl-support, .wl-legal { grid-template-columns: 1fr; }
+  .wl-page { padding-top: 40px; padding-bottom: 40px; }
   .wl-support-side, .wl-toc { position: static; }
   .wl-toc { display: none; }
-  .wl-footer-inner { flex-direction: column; gap: 24px; }
+  .wl-footer-inner { flex-direction: column; gap: 24px; padding-top: 32px; padding-bottom: 36px; }
   .wl-scrollcup { right: 14px; bottom: 14px; transform: scale(.85); }
+}
+@media (max-width: 480px) {
+  .wl-collection { padding: 20px; }
+  .wl-collection-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .wl-collection h2 { overflow-wrap: anywhere; }
 }

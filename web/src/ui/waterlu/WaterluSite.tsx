@@ -143,11 +143,19 @@ function DownloadButton({ copy, wide = false }: { copy: WaterluCopy; wide?: bool
 function Home({ copy, language }: { copy: WaterluCopy; language: WaterluLanguage }) {
   const heroRef = useRef<HTMLElement>(null)
   const reduce = useReducedMotion()
+  const [compact, setCompact] = useState(() => window.matchMedia('(max-width: 860px)').matches)
+  useEffect(() => {
+    const media = window.matchMedia('(max-width: 860px)')
+    const update = () => setCompact(media.matches)
+    media.addEventListener('change', update)
+    return () => media.removeEventListener('change', update)
+  }, [])
+  const parallax = !reduce && !compact
   const { scrollYProgress: hero } = useScroll({ target: heroRef, offset: ['start start', 'end start'] })
-  const phoneY = useTransform(hero, [0, 1], [0, reduce ? 0 : 120])
-  const phoneR = useTransform(hero, [0, 1], [0, reduce ? 0 : -4])
-  const textY = useTransform(hero, [0, 1], [0, reduce ? 0 : -60])
-  const orbit = [useTransform(hero, [0, 1], [0, reduce ? 0 : -220]), useTransform(hero, [0, 1], [0, reduce ? 0 : -140]), useTransform(hero, [0, 1], [0, reduce ? 0 : -300])]
+  const phoneY = useTransform(hero, [0, 1], [0, parallax ? 120 : 0])
+  const phoneR = useTransform(hero, [0, 1], [0, parallax ? -4 : 0])
+  const textY = useTransform(hero, [0, 1], [0, parallax ? -60 : 0])
+  const orbit = [useTransform(hero, [0, 1], [0, parallax ? -220 : 0]), useTransform(hero, [0, 1], [0, parallax ? -140 : 0]), useTransform(hero, [0, 1], [0, parallax ? -300 : 0])]
 
   const stepsRef = useRef<HTMLElement>(null)
   const { scrollYProgress: steps } = useScroll({ target: stepsRef, offset: ['start 75%', 'end 55%'] })
