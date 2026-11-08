@@ -1,7 +1,7 @@
 // Water Lu 官网文案（中文 / English）。隐私政策和使用条款正文在 waterluLegal.json，与 App 内同一份。
 export type WaterluLanguage = 'zh' | 'en'
 
-export const WATERLU_EMAIL = 'support-waterlu@dengzh.site'
+export const WATERLU_EMAIL = 'water-lu@dengzh.site'
 // 上架后填 App Store 链接；为空时按钮显示「即将上架」
 export const WATERLU_APP_STORE_URL = ''
 
